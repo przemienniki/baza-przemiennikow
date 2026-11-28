@@ -218,11 +218,11 @@
         "networks": [],
         "tx_frequency": 145.575,
         "tx_ctcss": false,
-        "rx_frequency": 149.975,
+        "rx_frequency": 144.975,
         "rx_ctcss": 103.5,
         "rx_1750": false,
-        "duplex": "+",
-        "offset": 4.4,
+        "duplex": "-",
+        "offset": 0.6,
         "status": "working",
         "coordinates": [
             50.8536421,
@@ -311,11 +311,11 @@
         "offset": 7.6,
         "status": "working",
         "coordinates": [
-            51.1758,
-            18.125
+            51.2929082,
+            18.2084012
         ],
         "qth": "Wieruszow",
-        "locator": "JO91BH"
+        "locator": "JO91CH"
     },
     {
         "callsign": "SR7LK",
@@ -323,12 +323,12 @@
             "fm"
         ],
         "networks": [],
-        "tx_frequency": 1270.7,
+        "tx_frequency": 1298.75,
         "tx_ctcss": false,
-        "rx_frequency": 1298.7,
+        "rx_frequency": 1270.75,
         "rx_ctcss": false,
         "rx_1750": false,
-        "duplex": "+",
+        "duplex": "-",
         "offset": 28,
         "status": "working",
         "coordinates": [
@@ -426,11 +426,10 @@
     {
         "callsign": "SR1GL",
         "modes": [
-            "fm"
+            "fm",
+            "sqlink"
         ],
-        "networks": [
-            "fmpoland"
-        ],
+        "networks": [],
         "tx_frequency": 145.28,
         "tx_ctcss": 82.5,
         "rx_frequency": 145.28,
@@ -518,12 +517,12 @@
             "fm"
         ],
         "networks": [],
-        "tx_frequency": 431.875,
+        "tx_frequency": 439.475,
         "tx_ctcss": 94.8,
-        "rx_frequency": 439.475,
+        "rx_frequency": 431.875,
         "rx_ctcss": 94.8,
         "rx_1750": false,
-        "duplex": "+",
+        "duplex": "-",
         "offset": 7.6,
         "status": "working",
         "coordinates": [
@@ -626,7 +625,8 @@
         "callsign": "SR1ZS",
         "modes": [
             "fm",
-            "c4fm"
+            "c4fm",
+            "dmr"
         ],
         "networks": [],
         "tx_frequency": 439,
@@ -942,7 +942,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "inprogress",
+        "status": "working",
         "coordinates": [
             50.341733,
             19.210983
@@ -1243,12 +1243,12 @@
             "dmr"
         ],
         "networks": [],
-        "tx_frequency": 431.3375,
+        "tx_frequency": 438.9375,
         "tx_ctcss": 77,
-        "rx_frequency": 438.9375,
+        "rx_frequency": 431.3375,
         "rx_ctcss": 77,
         "rx_1750": false,
-        "duplex": "+",
+        "duplex": "-",
         "offset": 7.6,
         "status": "working",
         "coordinates": [
@@ -2857,15 +2857,16 @@
     },
     {
         "callsign": "SR9NSC",
-        "modes": [],
+        "modes": [
+            "fm"
+        ],
         "networks": [
-            "echolink",
             "fmpoland"
         ],
         "tx_frequency": 145.3375,
         "tx_ctcss": 103.5,
         "rx_frequency": 145.3375,
-        "rx_ctcss": false,
+        "rx_ctcss": 103.5,
         "rx_1750": false,
         "duplex": false,
         "offset": 0,
@@ -3934,7 +3935,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             50.607544,
             23.261111
@@ -3955,7 +3956,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 0.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             50.607544,
             23.261111
@@ -3997,7 +3998,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             51.548785,
             23.548394
@@ -4029,9 +4030,9 @@
     {
         "callsign": "SR8UWD",
         "modes": [
-            "dstar",
+            "c4fm",
             "dmr",
-            "c4fm"
+            "dstar"
         ],
         "networks": [],
         "tx_frequency": 438.5125,
@@ -4041,7 +4042,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             51.558078,
             23.55371
@@ -4148,7 +4149,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             52.18624,
             22.78165
@@ -4356,7 +4357,6 @@
             "fm"
         ],
         "networks": [
-            "echolink",
             "fmpoland"
         ],
         "tx_frequency": 145.2875,
@@ -4849,7 +4849,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 0.6,
-        "status": "off",
+        "status": "working",
         "coordinates": [
             49.885216,
             22.38942
@@ -4935,7 +4935,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             51.558118,
             23.553329
@@ -5022,8 +5022,8 @@
         "offset": 7.6,
         "status": "off",
         "coordinates": [
-            49.885216,
-            22.38942
+            49.8862984,
+            22.3815536
         ],
         "qth": "Drohobyczka-Dubiecko",
         "locator": "KN19EV"
@@ -5307,9 +5307,9 @@
     {
         "callsign": "SR8AVB",
         "modes": [
-            "dstar",
+            "c4fm",
             "dmr",
-            "c4fm"
+            "dstar"
         ],
         "networks": [],
         "tx_frequency": 439.0125,
@@ -5319,7 +5319,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             52.030614,
             23.147055
@@ -6282,12 +6282,12 @@
         "networks": [
             "fmlink"
         ],
-        "tx_frequency": 431.125,
+        "tx_frequency": 438.725,
         "tx_ctcss": 88.5,
-        "rx_frequency": 438.725,
+        "rx_frequency": 431.125,
         "rx_ctcss": 88.5,
         "rx_1750": false,
-        "duplex": "+",
+        "duplex": "-",
         "offset": 7.6,
         "status": "working",
         "coordinates": [
@@ -8330,7 +8330,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "inprogress",
+        "status": "working",
         "coordinates": [
             52.544962,
             19.719402
@@ -8436,7 +8436,8 @@
         "callsign": "SR5O",
         "modes": [
             "fm",
-            "c4fm"
+            "c4fm",
+            "nxdn"
         ],
         "networks": [],
         "tx_frequency": 145.675,
@@ -9041,6 +9042,29 @@
         ],
         "qth": "Gora Dylewska EMITEL",
         "locator": "JO93XN"
+    },
+    {
+        "callsign": "SR4UG",
+        "modes": [
+            "c4fm",
+            "dmr",
+            "dstar"
+        ],
+        "networks": [],
+        "tx_frequency": 438.775,
+        "tx_ctcss": false,
+        "rx_frequency": 431.175,
+        "rx_ctcss": false,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            54.0252175,
+            23.3658594
+        ],
+        "qth": "Giby",
+        "locator": "KO14QA"
     },
     {
         "callsign": "SR4UBI",
@@ -9671,7 +9695,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             53.159484,
             22.091746
@@ -11253,7 +11277,7 @@
     {
         "callsign": "SR2WE",
         "modes": [
-            "c4fm"
+            "fm"
         ],
         "networks": [],
         "tx_frequency": 439.225,
