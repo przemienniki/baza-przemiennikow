@@ -1,5 +1,133 @@
 [
     {
+        "callsign": "SR1GOL",
+        "modes": [
+            "fm",
+            "sqlink"
+        ],
+        "networks": [],
+        "tx_frequency": 433.9625,
+        "tx_ctcss": 77,
+        "rx_frequency": 433.9625,
+        "rx_ctcss": 77,
+        "rx_1750": false,
+        "duplex": false,
+        "offset": 0,
+        "status": "working",
+        "coordinates": [
+            53.56315718490872,
+            14.817991674936515
+        ],
+        "qth": "Goleniow",
+        "locator": "JO73JN"
+    },
+    {
+        "callsign": "SR2CK",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 439.275,
+        "tx_ctcss": false,
+        "rx_frequency": 431.675,
+        "rx_ctcss": 94.8,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "inprogress",
+        "coordinates": [
+            53.6992091,
+            17.5844765
+        ],
+        "qth": "Chojnice",
+        "locator": "JO83TQ"
+    },
+    {
+        "callsign": "SR9NWS",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 438.65,
+        "tx_ctcss": 103.5,
+        "rx_frequency": 431.05,
+        "rx_ctcss": 103.5,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "inprogress",
+        "coordinates": [
+            49.6048768,
+            20.7400521
+        ],
+        "qth": "Nowy Sacz",
+        "locator": "KN09IO"
+    },
+    {
+        "callsign": "SR6UWB",
+        "modes": [
+            "c4fm",
+            "dmr"
+        ],
+        "networks": [],
+        "tx_frequency": 439.3125,
+        "tx_ctcss": false,
+        "rx_frequency": 431.7125,
+        "rx_ctcss": false,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            50.7795014,
+            16.2108698
+        ],
+        "qth": "Gora Chelmiec",
+        "locator": "JO80CS"
+    },
+    {
+        "callsign": "SR2PMW",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 1270.25,
+        "tx_ctcss": 94.8,
+        "rx_frequency": 1298.25,
+        "rx_ctcss": 94.8,
+        "rx_1750": false,
+        "duplex": "+",
+        "offset": 28,
+        "status": "testing",
+        "coordinates": [
+            54.5518938,
+            18.5356361
+        ],
+        "qth": "Gdynia",
+        "locator": "JO94GN"
+    },
+    {
+        "callsign": "SR5PUFO",
+        "modes": [
+            "nxdn"
+        ],
+        "networks": [],
+        "tx_frequency": 144.8375,
+        "tx_ctcss": false,
+        "rx_frequency": 144.8375,
+        "rx_ctcss": false,
+        "rx_1750": false,
+        "duplex": false,
+        "offset": 0,
+        "status": "working",
+        "coordinates": [
+            52.1879112,
+            20.8533382
+        ],
+        "qth": "",
+        "locator": "KO02KE"
+    },
+    {
         "callsign": "SR5OXO",
         "modes": [
             "nxdn"
@@ -9210,7 +9338,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             53.4024357,
             20.9458226

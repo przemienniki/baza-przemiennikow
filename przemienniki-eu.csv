@@ -1,4 +1,10 @@
 Callsign,Modes,Networks,TX Frequency,TX CTCSS,RX Frequency,RX CTCSS,RX 1750,Duplex,Offset,Status,Latitude,Longitude,QTH,Locator
+SR1GOL,"fm, sqlink",,433.9625,77,433.9625,77,false,false,0,working,53.56315718,14.81799167,Goleniow,JO73JN
+SR2CK,fm,,439.275,false,431.675,94.8,false,-,7.6,inprogress,53.6992091,17.5844765,Chojnice,JO83TQ
+SR9NWS,fm,,438.65,103.5,431.05,103.5,false,-,7.6,inprogress,49.6048768,20.7400521,Nowy Sacz,KN09IO
+SR6UWB,"c4fm, dmr",,439.3125,false,431.7125,false,false,-,7.6,working,50.7795014,16.2108698,Gora Chelmiec,JO80CS
+SR2PMW,fm,,1270.25,94.8,1298.25,94.8,false,+,28,testing,54.5518938,18.5356361,Gdynia,JO94GN
+SR5PUFO,nxdn,,144.8375,false,144.8375,false,false,false,0,working,52.1879112,20.8533382,,KO02KE
 SR5OXO,nxdn,,144.8625,false,144.8625,false,false,false,0,working,52.15028,21.04194,Warszawa - Ursynow,KO02MD
 SR3WR,fm,,438.825,110.9,431.225,110.9,false,-,7.6,working,52.7092727,16.3925027,Wronki,JO82ER
 SR7VTM,"fm, c4fm",,145.65,118.8,145.05,118.8,false,-,0.6,inprogress,51.5478996,20.0449526,Tomaszow Mazowiecki,KO01AN
@@ -423,7 +429,7 @@ SR4SWE,dstar,,439.45,false,431.85,false,false,-,7.6,off,53.563494,21.219062,Swie
 SR4SW,"fm, atv",,439.325,false,431.725,false,false,-,7.6,off,53.563494,21.219062,Swietajno,KO03ON
 SR4SUU,fm,,438.9,false,431.3,false,false,-,7.6,working,54.098344,22.924715,"Suwalki, ul. Mickiewicza 15",KO14LC
 SR4SU,fm,,438.8,67,431.2,67,false,-,7.6,working,54.196059,22.872801,Jeleniewo,KO14KE
-SR4SN,"fm, c4fm",,438.875,false,431.275,67,false,-,7.6,working,53.4024357,20.9458226,Wielbark,KO03LJ
+SR4SN,"fm, c4fm",,438.875,false,431.275,67,false,-,7.6,off,53.4024357,20.9458226,Wielbark,KO03LJ
 SR4SA,fm,,439.375,67,431.775,67,false,-,7.6,working,53.409137,23.484552,Sokolka,KO13RJ
 SR4S,fm,,145.575,67,144.975,67,false,-,0.6,working,53.409137,23.484552,Sokolka,KO13RJ
 SR4RS,fm,,145.7,67,145.1,67,false,-,0.6,working,53.134117,23.172523,Bialystok,KO13OD
