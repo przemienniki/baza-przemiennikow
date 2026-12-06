@@ -402,7 +402,7 @@ SR5MM,fm,,438.95,127.3,431.35,127.3,false,-,7.6,working,52.177192,21.552627,Mins
 SR5MDV,dmr,,438.8875,false,431.2875,false,false,-,7.6,working,52.177192,21.552627,Minsk Mazowiecki,KO02SE
 SR5LW,fm,,1298.1,false,1270.1,false,false,-,28,off,52.15872,20.81788,Pruszkow,KO02JD
 SR5LOM,fm,,1298.4,false,1270.4,false,false,-,28,inprogress,52.34111,20.8843,Lomianki,KO02KI
-SR5KPN,fm,,438.2,127.3,430.6,127.3,false,-,7.6,working,52.29863,20.530593,Zamczysko,KO02GH
+SR5KPN,"fm, dmr, nxdn",,438.2,127.3,430.6,127.3,false,-,7.6,working,52.29863,20.530593,Zamczysko,KO02GH
 SR5KP,fm,,29.68,127.3,29.58,127.3,false,-,0.1,off,52.175313,20.742929,Moszna-Parcela komin Elektrocieplowni Pruszkow II,KO02IE
 SR5KO,fm,,439.2,118.8,431.6,118.8,false,-,7.6,off,51.561205,21.56698,Kozienice,KO01SN
 SR5KAB,dmr,,439.4,false,431.8,false,false,-,7.6,off,52.219587,21.017187,Warszawa,KO02MF
