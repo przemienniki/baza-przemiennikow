@@ -176,7 +176,7 @@ SR9CZE,fm,,439.5625,false,431.9625,67,false,-,7.6,working,50.843583,19.133441,Cz
 SR9CZC,,,145.3375,107.2,145.3375,false,false,false,0,off,50.784237,19.127363,Czestochowa,JO90NS
 SR9CZ,dstar,,439.175,false,431.575,false,false,-,7.6,working,50.814463,19.12091,Czestochowa,JO90NT
 SR9CSR,dmr,,439.5125,false,431.9125,false,false,-,7.6,off,49.933851,19.249664,Osiek,JN99OW
-SR9C,fm,,145.6,103.5,145,103.5,false,-,0.6,working,50.044058,20.174012,Niepolomice,Ko00cb
+SR9C,fm,,145.6,103.5,145,103.5,false,-,0.6,off,50.044058,20.174012,Niepolomice,Ko00cb
 SR9BSR,"fm, dmr",,438.25,false,430.65,74.4,false,-,7.6,working,49.760053,19.001327,Gora Szyndzielnia,JN99MS
 SR9BN,dmr,,439.225,false,431.625,false,false,-,7.6,working,50.319022,19.115659,Bedzin,JO90NH
 SR9B,"fm, c4fm",,145.7125,false,145.1125,67,true,-,0.6,off,49.685223,19.029843,Skrzyczne,JN99MQ

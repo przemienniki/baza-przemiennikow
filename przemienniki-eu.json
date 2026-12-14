@@ -3849,7 +3849,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 0.6,
-        "status": "working",
+        "status": "off",
         "coordinates": [
             50.044058,
             20.174012
