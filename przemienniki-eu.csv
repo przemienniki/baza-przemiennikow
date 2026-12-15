@@ -1,4 +1,8 @@
 Callsign,Modes,Networks,TX Frequency,TX CTCSS,RX Frequency,RX CTCSS,RX 1750,Duplex,Offset,Status,Latitude,Longitude,QTH,Locator
+SR9M,fm,,145.1625,107.2,145.7625,107.2,false,+,0.6,inprogress,50.0309773,20.2035999,Niepolomice,KO00CA
+SR5CBA,fm,,438.725,127.3,431.125,127.3,false,-,7.6,working,52.16667,21,Warszawa,KO02ME
+SR7CBA,fm,,431.125,127.3,438.725,127.3,false,+,7.6,working,52.2082477,21.0131335,,KO02ME
+SR7SSR,"fm, sqlink",,439.025,false,431.425,123,false,-,7.6,working,51.3522558,19.3701321,Belchatow,JO91QI
 SR1GOL,"fm, sqlink",,433.9625,77,433.9625,77,false,false,0,working,53.56315718,14.81799167,Goleniow,JO73JN
 SR2CK,fm,,439.275,false,431.675,94.8,false,-,7.6,inprogress,53.6992091,17.5844765,Chojnice,JO83TQ
 SR9NWS,fm,,438.65,false,431.05,103.5,false,-,7.6,working,49.6048768,20.7400521,Nowy Sacz,KN09IO

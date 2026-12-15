@@ -1,5 +1,92 @@
 [
     {
+        "callsign": "SR9M",
+        "modes": [
+            "fm"
+        ],
+        "networks": [
+            "fmpoland"
+        ],
+        "tx_frequency": 145.1625,
+        "tx_ctcss": 107.2,
+        "rx_frequency": 145.7625,
+        "rx_ctcss": 107.2,
+        "rx_1750": false,
+        "duplex": "+",
+        "offset": 0.6,
+        "status": "inprogress",
+        "coordinates": [
+            50.0309773,
+            20.2035999
+        ],
+        "qth": "Niepolomice",
+        "locator": "KO00CA"
+    },
+    {
+        "callsign": "SR5CBA",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 438.725,
+        "tx_ctcss": 127.3,
+        "rx_frequency": 431.125,
+        "rx_ctcss": 127.3,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            52.16667,
+            21
+        ],
+        "qth": "Warszawa",
+        "locator": "KO02ME"
+    },
+    {
+        "callsign": "SR7CBA",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 431.125,
+        "tx_ctcss": 127.3,
+        "rx_frequency": 438.725,
+        "rx_ctcss": 127.3,
+        "rx_1750": false,
+        "duplex": "+",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            52.2082477,
+            21.0131335
+        ],
+        "qth": "",
+        "locator": "KO02ME"
+    },
+    {
+        "callsign": "SR7SSR",
+        "modes": [
+            "fm",
+            "sqlink"
+        ],
+        "networks": [],
+        "tx_frequency": 439.025,
+        "tx_ctcss": false,
+        "rx_frequency": 431.425,
+        "rx_ctcss": 123,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            51.3522558,
+            19.3701321
+        ],
+        "qth": "Belchatow",
+        "locator": "JO91QI"
+    },
+    {
         "callsign": "SR1GOL",
         "modes": [
             "fm",
