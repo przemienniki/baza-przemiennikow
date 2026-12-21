@@ -1,5 +1,26 @@
 [
     {
+        "callsign": "SR5WL",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 145.625,
+        "tx_ctcss": 127.3,
+        "rx_frequency": 145.025,
+        "rx_ctcss": 127.3,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 0.6,
+        "status": "working",
+        "coordinates": [
+            52.2843257,
+            20.94257
+        ],
+        "qth": "KO02LG",
+        "locator": "KO02LG"
+    },
+    {
         "callsign": "SR9M",
         "modes": [
             "fm"
@@ -37,8 +58,8 @@
         "offset": 7.6,
         "status": "working",
         "coordinates": [
-            52.16667,
-            21
+            52.2068703,
+            21.0065031
         ],
         "qth": "Warszawa",
         "locator": "KO02ME"
@@ -1835,8 +1856,8 @@
         "offset": 7.6,
         "status": "working",
         "coordinates": [
-            52.136228,
-            18.860674
+            52.1265,
+            18.856
         ],
         "qth": "Zalesie",
         "locator": "JO92KD"
@@ -2660,6 +2681,29 @@
         ],
         "qth": "Pcim - Kudlacze",
         "locator": "KN09AS"
+    },
+    {
+        "callsign": "SR9TG",
+        "modes": [
+            "fm"
+        ],
+        "networks": [
+            "echolink"
+        ],
+        "tx_frequency": 145.6125,
+        "tx_ctcss": 71.9,
+        "rx_frequency": 145.0125,
+        "rx_ctcss": 71.9,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 0.6,
+        "status": "working",
+        "coordinates": [
+            50.4417637,
+            18.8552856
+        ],
+        "qth": "Tarnowskie Gory",
+        "locator": "JO90KK"
     },
     {
         "callsign": "SR9TB",
@@ -4068,7 +4112,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "off",
+        "status": "working",
         "coordinates": [
             49.766749,
             20.059544
@@ -11106,6 +11150,27 @@
         ],
         "qth": "Krzemieniewo",
         "locator": "JO81KU"
+    },
+    {
+        "callsign": "SR3KHA",
+        "modes": [
+            "c4fm"
+        ],
+        "networks": [],
+        "tx_frequency": 438.3125,
+        "tx_ctcss": false,
+        "rx_frequency": 430.7125,
+        "rx_ctcss": false,
+        "rx_1750": false,
+        "duplex": "-",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            52.205,
+            18.635
+        ],
+        "qth": "62-600 Kolo, ul. Dabrowskiego 7",
+        "locator": "JO92HE"
     },
     {
         "callsign": "SR3KH",

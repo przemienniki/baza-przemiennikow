@@ -1,6 +1,7 @@
 Callsign,Modes,Networks,TX Frequency,TX CTCSS,RX Frequency,RX CTCSS,RX 1750,Duplex,Offset,Status,Latitude,Longitude,QTH,Locator
+SR5WL,fm,,145.625,127.3,145.025,127.3,false,-,0.6,working,52.2843257,20.94257,KO02LG,KO02LG
 SR9M,fm,,145.1625,107.2,145.7625,107.2,false,+,0.6,inprogress,50.0309773,20.2035999,Niepolomice,KO00CA
-SR5CBA,fm,,438.725,127.3,431.125,127.3,false,-,7.6,working,52.16667,21,Warszawa,KO02ME
+SR5CBA,fm,,438.725,127.3,431.125,127.3,false,-,7.6,working,52.2068703,21.0065031,Warszawa,KO02ME
 SR7CBA,fm,,431.125,127.3,438.725,127.3,false,+,7.6,working,52.2082477,21.0131335,,KO02ME
 SR7SSR,"fm, sqlink",,439.025,false,431.425,123,false,-,7.6,working,51.3522558,19.3701321,Belchatow,JO91QI
 SR1GOL,"fm, sqlink",,433.9625,77,433.9625,77,false,false,0,working,53.56315718,14.81799167,Goleniow,JO73JN
@@ -83,7 +84,7 @@ SR8Y,fm,,145.65,123,145.05,123,false,-,0.6,working,49.96557,21.99461,Rzeszow,KN0
 SR5ECHO,fm,,439.15,false,439.15,false,false,false,0,testing,52.188,20.875,Warszawa,KO02ke
 SR8LN,fm,,438.675,67,431.075,67,false,-,7.6,working,51.2413465,22.50971378,Lublin,KO11gf
 SR8LUB,fm,,439.4,77,431.8,77,false,-,7.6,testing,51.235083,22.522944,Lublin,KO11gf
-SR3DAB,dstar,,438.575,false,430.975,false,false,-,7.6,working,52.136228,18.860674,Zalesie,JO92KD
+SR3DAB,dstar,,438.575,false,430.975,false,false,-,7.6,working,52.1265,18.856,Zalesie,JO92KD
 SR3DAB,dmr,,439.575,false,431.975,false,false,-,7.6,working,52.1264,18.8562,Zalesie,JO92KD
 SR6DJG,dmr,,439.1625,false,431.5625,false,false,-,7.6,off,50.944061,15.762719,Jezow Sudecki,JO70VW
 SR4PL,fm,,439.575,67,430.175,67,false,-,9.4,working,53.938,20.458,Podlesna 66,KO03FW
@@ -122,6 +123,7 @@ SR9UCZ,dmr,,439.0875,false,431.4875,false,false,-,7.6,working,50.843583,19.13344
 SR9TRZ,dmr,,438.575,false,430.975,false,false,-,7.6,working,50.173858,19.472398,Trzebinia,JO90RE
 SR9TR,dmr,,439.175,false,431.575,false,false,-,7.6,working,50.02509,21.007561,Tarnow,KO00MA
 SR9TM,"fm, dstar",,438.5125,103.5,430.9125,103.5,false,-,7.6,working,49.782306,20.022833,Pcim - Kudlacze,KN09AS
+SR9TG,fm,,145.6125,71.9,145.0125,71.9,false,-,0.6,working,50.4417637,18.8552856,Tarnowskie Gory,JO90KK
 SR9TB,fm,,438.775,103.5,431.175,103.5,true,-,7.6,working,49.884356,20.911473,Gora Wal - Tarnow,KN09KV
 SR9SZ,c4fm,,439.15,false,431.55,false,false,-,7.6,working,50.298203,19.005029,Siemianowice Slaskie,JO90MH
 SR9SS,fm,,439.1,71.9,431.5,71.9,false,-,7.6,off,50.298203,19.005029,Siemianowice Slaskie,JO90MH
@@ -186,7 +188,7 @@ SR9BN,dmr,,439.225,false,431.625,false,false,-,7.6,working,50.319022,19.115659,B
 SR9B,"fm, c4fm",,145.7125,false,145.1125,67,true,-,0.6,off,49.685223,19.029843,Skrzyczne,JN99MQ
 SR9ASR,"fm, dmr",,438.3,74.4,430.7,74.4,false,-,7.6,working,49.787232,19.22477,Gora Zar,JN99OS
 SR9AMS,"fm, c4fm",,145.2375,107.2,145.2375,false,false,false,0,off,49.71934,20.45485,(zmiana lokalizacji),KN09FR
-SR9AE,fm,,438.825,103.5,431.225,103.5,false,-,7.6,off,49.766749,20.059544,Obserwatorium astronomiczne na Gorze Lubomir,KN09AS
+SR9AE,fm,,438.825,103.5,431.225,103.5,false,-,7.6,working,49.766749,20.059544,Obserwatorium astronomiczne na Gorze Lubomir,KN09AS
 SR9AD,c4fm,,439,false,431.4,false,false,-,7.6,working,50.027327,19.923507,Krakow,JO90XA
 SR9ABC,fm,,51.99,false,51.39,false,false,-,0.6,off,49.466565,20.556552,Szczawnica - Gora Przehyba (Teren schroniska),KN09GL
 SR9A,fm,,145.775,false,145.175,false,true,-,0.6,working,49.884356,20.911473,Gora Wal - Tarnow,KN09KV
@@ -511,6 +513,7 @@ SR3LW,fm,,439.125,110.9,431.525,110.9,false,-,7.6,working,52.430375,16.195741,Lw
 SR3LS,fm,,439.275,103.5,431.675,103.5,false,-,7.6,working,51.847173,16.597824,Leszno,JO81HU
 SR3L,fm,,145.775,103.5,145.175,103.5,false,-,0.6,working,51.847173,16.597824,Leszno,JO81HU
 SR3KRZ,dmr,,438.6875,false,431.0875,false,false,-,7.6,working,51.857324,16.842054,Krzemieniewo,JO81KU
+SR3KHA,c4fm,,438.3125,false,430.7125,false,false,-,7.6,working,52.205,18.635,"62-600 Kolo, ul. Dabrowskiego 7",JO92HE
 SR3KH,fm,,438.8,false,431.2,false,false,-,7.6,working,52.208723,18.629383,Kolo - ZST,JO92HF
 SR3KEP,"fm, dmr, c4fm",,438.4375,false,430.8375,103.5,false,-,7.6,off,51.297605,18.00335,Kepno,JO91AH
 SR3KA,dmr,,439.375,false,431.775,false,false,-,7.6,working,51.958967,16.162937,Kaszczor,JO81BX
