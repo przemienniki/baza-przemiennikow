@@ -1,4 +1,5 @@
 Callsign,Modes,Networks,TX Frequency,TX CTCSS,RX Frequency,RX CTCSS,RX 1750,Duplex,Offset,Status,Latitude,Longitude,QTH,Locator
+SR23PMW,fm,,1270.25,94.8,1298.25,94.8,false,+,28,planned,54.5506742,18.5346758,Gdynia,JO94GN
 SR5WL,fm,,145.625,127.3,145.025,127.3,false,-,0.6,working,52.2843257,20.94257,KO02LG,KO02LG
 SR9M,fm,,145.1625,107.2,145.7625,107.2,false,+,0.6,inprogress,50.0309773,20.2035999,Niepolomice,KO00CA
 SR5CBA,fm,,438.725,127.3,431.125,127.3,false,-,7.6,working,52.2068703,21.0065031,Warszawa,KO02ME

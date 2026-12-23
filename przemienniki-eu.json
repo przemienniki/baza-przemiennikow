@@ -1,5 +1,26 @@
 [
     {
+        "callsign": "SR23PMW",
+        "modes": [
+            "fm"
+        ],
+        "networks": [],
+        "tx_frequency": 1270.25,
+        "tx_ctcss": 94.8,
+        "rx_frequency": 1298.25,
+        "rx_ctcss": 94.8,
+        "rx_1750": false,
+        "duplex": "+",
+        "offset": 28,
+        "status": "planned",
+        "coordinates": [
+            54.5506742,
+            18.5346758
+        ],
+        "qth": "Gdynia",
+        "locator": "JO94GN"
+    },
+    {
         "callsign": "SR5WL",
         "modes": [
             "fm"
