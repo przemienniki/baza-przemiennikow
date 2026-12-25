@@ -1,4 +1,5 @@
 Callsign,Modes,Networks,TX Frequency,TX CTCSS,RX Frequency,RX CTCSS,RX 1750,Duplex,Offset,Status,Latitude,Longitude,QTH,Locator
+SR8LKD,"fm, dmr",,431.6,false,439.2,false,false,+,7.6,working,50.9291151,22.244187,Krasnik,KO10CW
 SR23PMW,fm,,1270.25,94.8,1298.25,94.8,false,+,28,planned,54.5506742,18.5346758,Gdynia,JO94GN
 SR5WL,fm,,145.625,127.3,145.025,127.3,false,-,0.6,working,52.2843257,20.94257,KO02LG,KO02LG
 SR9M,fm,,145.1625,107.2,145.7625,107.2,false,+,0.6,inprogress,50.0309773,20.2035999,Niepolomice,KO00CA
@@ -376,7 +377,7 @@ SR5WD,"dmr, c4fm",,438.4,false,430.8,false,false,-,7.6,off,52.175313,20.742929,M
 SR5WC,dstar,,438.6,false,431,false,false,-,7.6,working,52.175313,20.742929,Moszna-Parcela komin Elektrocieplowni Pruszkow II,KO02IE
 SR5WB,dmr,,438.55,false,430.95,false,false,-,7.6,working,52.175313,20.742929,Moszna-Parcela komin Elektrocieplowni Pruszkow II,KO02IE
 SR5WAD,"fm, dmr",,438.3375,127.3,430.7375,127.3,false,-,7.6,working,52.268254,21.128688,Warszawa - komin EC Kaweczyn,KO02NG
-SR5WA,fm,,439.35,127.3,431.75,127.3,false,-,7.6,off,52.268254,21.128688,Warszawa - komin EC Kaweczyn,KO02NG
+SR5WA,dmr,,439.35,127.3,431.75,127.3,false,-,7.6,working,52.268254,21.128688,Warszawa - komin EC Kaweczyn,KO02NG
 SR5W,"fm, dmr",,145.75,127.3,145.15,127.3,false,-,0.6,working,52.268254,21.128688,Warszawa - komin EC Kaweczyn,KO02NG
 SR5VW,fm,,438.825,67,431.225,67,false,-,7.6,working,52.880556,21.400833,Rozan EMITEL,KO02QV
 SR5UVR,dstar,,438.525,false,430.925,false,false,-,7.6,working,51.406036,21.152552,Radom,KO01NJ

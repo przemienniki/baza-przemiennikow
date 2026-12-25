@@ -1,5 +1,27 @@
 [
     {
+        "callsign": "SR8LKD",
+        "modes": [
+            "fm",
+            "dmr"
+        ],
+        "networks": [],
+        "tx_frequency": 431.6,
+        "tx_ctcss": false,
+        "rx_frequency": 439.2,
+        "rx_ctcss": false,
+        "rx_1750": false,
+        "duplex": "+",
+        "offset": 7.6,
+        "status": "working",
+        "coordinates": [
+            50.9291151,
+            22.244187
+        ],
+        "qth": "Krasnik",
+        "locator": "KO10CW"
+    },
+    {
         "callsign": "SR23PMW",
         "modes": [
             "fm"
@@ -8166,7 +8188,7 @@
     {
         "callsign": "SR5WA",
         "modes": [
-            "fm"
+            "dmr"
         ],
         "networks": [],
         "tx_frequency": 439.35,
@@ -8176,7 +8198,7 @@
         "rx_1750": false,
         "duplex": "-",
         "offset": 7.6,
-        "status": "off",
+        "status": "working",
         "coordinates": [
             52.268254,
             21.128688
